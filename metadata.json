@@ -1,0 +1,6 @@
+{
+  "name": "Customer Service Recovery Simulation",
+  "description": "An interactive, scenario-based game for banking employees to develop and test customer service recovery, leadership, complaint handling, and emotional intelligence skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
