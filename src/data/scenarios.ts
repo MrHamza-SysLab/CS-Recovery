@@ -886,51 +886,51 @@ export const recoveryActions: RecoveryAction[] = [
     satisfactionImpact: 15,
     scores: { ServiceRecovery: 10, CustomerFocus: 15, Communication: 15 }
   },
-  {
-    id: 'followup_call',
-    name: '24-Hour System Follow-up Hotline',
-    description: 'Establish a personal hotline check-in routine where the Branch Manager calls Hassan Raza directly once a week for portfolio reviews.',
-    cost: 10,
-    moraleImpact: -10, // staff works harder
-    satisfactionImpact: 15,
-    scores: { ServiceRecovery: 10, CustomerFocus: 15, Communication: 10 }
-  },
-  {
-    id: 'fee_reversal',
-    name: 'Complete Account Tariff Fee Reversal',
-    description: 'Reverse all monthly commercial trade tariffs and waive card service charges for the next 12 billing cycles.',
-    cost: 25,
-    moraleImpact: 10, // customers are happier, less pressure on staff
-    satisfactionImpact: 20,
-    scores: { ServiceRecovery: 18, ProblemSolving: 10, CustomerFocus: 15 }
-  },
-  {
-    id: 'personal_plan',
-    name: 'Bespoke Corporate Service Protocol',
-    description: 'Design and deploy custom business clearance workflows to ensure same-day waivers for all his international transactions.',
-    cost: 15,
-    moraleImpact: -5, // custom workflow is complex for team
-    satisfactionImpact: 15,
-    scores: { ServiceRecovery: 15, ProblemSolving: 15, CustomerFocus: 10 }
-  },
-  {
-    id: 'senior_escalation',
-    name: 'Senior Executive Engagement Brief',
-    description: 'Escalate his status portfolio to the Managing Director of Wealth Services to provide exclusive access to corporate board benefits.',
-    cost: 30,
-    moraleImpact: -5,
-    satisfactionImpact: 20,
-    scores: { ServiceRecovery: 12, CustomerFocus: 15, Leadership: 15 }
-  },
-  {
-    id: 'daily_updates',
-    name: 'Daily Automated Progress Logs',
-    description: 'Launch real-time digital message logs that transmit currency clearing snapshots directly to Hassan\'s private mobile phone.',
-    cost: 10,
-    moraleImpact: -5,
-    satisfactionImpact: 10,
-    scores: { ServiceRecovery: 10, ProblemSolving: 10, Communication: 15 }
-  }
+  // {
+  //   id: 'followup_call',
+  //   name: '24-Hour System Follow-up Hotline',
+  //   description: 'Establish a personal hotline check-in routine where the Branch Manager calls Hassan Raza directly once a week for portfolio reviews.',
+  //   cost: 10,
+  //   moraleImpact: -10, // staff works harder
+  //   satisfactionImpact: 15,
+  //   scores: { ServiceRecovery: 10, CustomerFocus: 15, Communication: 10 }
+  // },
+  // {
+  //   id: 'fee_reversal',
+  //   name: 'Complete Account Tariff Fee Reversal',
+  //   description: 'Reverse all monthly commercial trade tariffs and waive card service charges for the next 12 billing cycles.',
+  //   cost: 25,
+  //   moraleImpact: 10, // customers are happier, less pressure on staff
+  //   satisfactionImpact: 20,
+  //   scores: { ServiceRecovery: 18, ProblemSolving: 10, CustomerFocus: 15 }
+  // },
+  // {
+  //   id: 'personal_plan',
+  //   name: 'Bespoke Corporate Service Protocol',
+  //   description: 'Design and deploy custom business clearance workflows to ensure same-day waivers for all his international transactions.',
+  //   cost: 15,
+  //   moraleImpact: -5, // custom workflow is complex for team
+  //   satisfactionImpact: 15,
+  //   scores: { ServiceRecovery: 15, ProblemSolving: 15, CustomerFocus: 10 }
+  // },
+  // {
+  //   id: 'senior_escalation',
+  //   name: 'Senior Executive Engagement Brief',
+  //   description: 'Escalate his status portfolio to the Managing Director of Wealth Services to provide exclusive access to corporate board benefits.',
+  //   cost: 30,
+  //   moraleImpact: -5,
+  //   satisfactionImpact: 20,
+  //   scores: { ServiceRecovery: 12, CustomerFocus: 15, Leadership: 15 }
+  // },
+  // {
+  //   id: 'daily_updates',
+  //   name: 'Daily Automated Progress Logs',
+  //   description: 'Launch real-time digital message logs that transmit currency clearing snapshots directly to Hassan\'s private mobile phone.',
+  //   cost: 10,
+  //   moraleImpact: -5,
+  //   satisfactionImpact: 10,
+  //   scores: { ServiceRecovery: 10, ProblemSolving: 10, Communication: 15 }
+  // }
 ];
 
 // Let's define the 9 Dynamic Events
